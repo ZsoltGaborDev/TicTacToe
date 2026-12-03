@@ -19,6 +19,7 @@
 		04BAF40E209226A90066D42D /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BAF40D209226A90066D42D /* Player.swift */; };
 		D73DCD0322CA273300900793 /* GameTestCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = D73DCD0222CA273300900793 /* GameTestCase.swift */; };
 		D760B43422DC7CC500EDE11C /* TurnamentTestCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = D760B43322DC7CC500EDE11C /* TurnamentTestCase.swift */; };
+		D7C4754730C1C1B9000CF489 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7C4754630C1C1B9000CF489 /* SceneDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -48,6 +49,7 @@
 		D73DCCFC22CA269E00900793 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D73DCD0222CA273300900793 /* GameTestCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameTestCase.swift; sourceTree = "<group>"; };
 		D760B43322DC7CC500EDE11C /* TurnamentTestCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TurnamentTestCase.swift; sourceTree = "<group>"; };
+		D7C4754630C1C1B9000CF489 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -104,6 +106,7 @@
 				04A68A4A208B26D20050B3B0 /* Assets.xcassets */,
 				04A68A4C208B26D20050B3B0 /* LaunchScreen.storyboard */,
 				04A68A43208B26D20050B3B0 /* AppDelegate.swift */,
+				D7C4754630C1C1B9000CF489 /* SceneDelegate.swift */,
 			);
 			path = "Supporting files";
 			sourceTree = "<group>";
@@ -259,6 +262,7 @@
 				04BAF40E209226A90066D42D /* Player.swift in Sources */,
 				04A68A44208B26D20050B3B0 /* AppDelegate.swift in Sources */,
 				04A68A6A208B7F610050B3B0 /* Tournament.swift in Sources */,
+				D7C4754730C1C1B9000CF489 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
